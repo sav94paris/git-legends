@@ -64,7 +64,7 @@ window.GAME_DATA = {
 
   // nom d'équipe : animal + adjectif accordé
   teamAnimals: [
-    { name: "Pandas",          gender: "m" },
+    { name: "Pandas T",          gender: "m" },
     { name: "Licornes",        gender: "f" },
     { name: "Ratons Laveurs",  gender: "m" },
     { name: "Loutres",         gender: "f" },
