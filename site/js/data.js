@@ -20,7 +20,8 @@ window.GAME_DATA = {
     { title: "Forgeron des Certificats",  power: "Renouvelle les certificats avant leur expiration. Toujours." },
     { title: "Maître du Load Balancer",   power: "Répartit la charge si bien que personne ne la sent." },
     { title: "Sorcier du Shell",          power: "Écrit un script bash de 200 lignes qui marche du premier coup." },
-    { title: "Boss de Git",               power: "Résout un conflit de merge en fermant les yeux." }
+    { title: "Boss de Git",               power: "Résout un conflit de merge en fermant les yeux." },
+    { title: "Arc-en-Ciel Ultra Légendaire", power: "Déploie en prod un vendredi soir. Et ça passe." },
   ],
 
   // manies (dos de la carte)
@@ -99,7 +100,8 @@ window.GAME_DATA = {
     { id: "commune",    label: "Commune",    weight: 50, bonus: 0 },
     { id: "rare",       label: "Rare",       weight: 30, bonus: 6 },
     { id: "epique",     label: "Épique",     weight: 15, bonus: 12 },
-    { id: "legendaire", label: "Légendaire", weight: 5,  bonus: 20 }
+    { id: "legendaire", label: "Légendaire", weight: 5,  bonus: 20 },
+    { id: "ultra", label: "Ultra Légendaire", weight: 3, bonus: 30 }
   ],
 
   // rangs d'équipe selon la puissance moyenne par membre
